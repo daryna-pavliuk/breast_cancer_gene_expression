@@ -12,6 +12,7 @@ https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-prof
 ## Questions about the dataset:
 There are 1904 rows and 693 columns. \
 ### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
+
 I was exploring the age when patients got their breast cancer diagnosis. \
 ===== AGE ===== \
 count    1904.000000  \
@@ -28,12 +29,12 @@ The mean and median are quite close, suggesting that the age distribution is not
 ---
 ### Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
 ===== YOUNGEST PATIENTS ===== \
-'''
+```
       patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
 719        3467             21.93             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
 440         636             26.36      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
 953        4732             26.72      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
-'''
+```
 ===== OLDEST PATIENTS ===== \
 '''
       patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
