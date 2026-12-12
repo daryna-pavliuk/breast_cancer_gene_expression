@@ -8,9 +8,9 @@ https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-prof
 
 ---
 
-#Questions about the dataset:
+## Questions about the dataset:
 
-##Q1 · What are the min, max, mean and median of your numeric columns? → describe()
+### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
 I was exploring the age when patients got their breast cancer diagnosis. 
 ===== AGE =====
  count    1904.000000
@@ -22,7 +22,7 @@ min        21.930000 -> age of the youngest patient
 75%        70.592500
 max        96.290000 -> age of the oldest patient
 
-##Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
+### Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
 Three youngest patients:
 0    21.93
 1    26.36
@@ -32,7 +32,7 @@ Three oldest patients:
 1    92.14
 2    90.43
 
-##Q3 · How many rows per category, and the mean of a numeric column per category? → groupby()
+### Q3 · How many rows per category, and the mean of a numeric column per category? → groupby()
 Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (col "patient_id")
 ===== CANCER SUBTYPE =====
  integrative_cluster
@@ -49,8 +49,8 @@ Grouped data by cancer sybtypes (column "integrative_cluster"), and counted numb
 9       142
 Name: patient_id, dtype: int64
 
-##Q4 · How many rows meet a condition you choose? What % of all rows? → df[...]
+### Q4 · How many rows meet a condition you choose? What % of all rows? → df[...]
 396 patients had chemo, 20.8% from total
 
-##Q5 · Are two numeric columns related? → corr() + scatter plot
+### Q5 · Are two numeric columns related? → corr() + scatter plot
 Explored  correlation between cancer cell agresiveness and Nottingham prognostic index, Pearson correlation coefficient = 0.7205310224015096
