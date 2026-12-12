@@ -10,7 +10,7 @@ https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-prof
 ---
 
 ## Questions about the dataset:
-
+There are 1904 rows and 693 columns. \
 ### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
 I was exploring the age when patients got their breast cancer diagnosis. \
 ===== AGE ===== \
@@ -22,36 +22,56 @@ min        21.930000 -> age of the youngest patient \
 50%        61.770000 -> median age \
 75%        70.592500 \
 max        96.290000 -> age of the oldest patient \ 
-
+The average age at breast cancer diagnosis was 61.09 years, while the median was 61.77 years. \
+The youngest patient was 21.93 years old and the oldest was 96.29 years old. \
+The mean and median are quite close, suggesting that the age distribution is not strongly skewed.
+---
 ### Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
-Three youngest patients: \
-0    21.93 \
-1    26.36 \
-2    26.72 \
-Three oldest patients: \
-0    96.29 \
-1    92.14 \
-2    90.43 \
+===== YOUNGEST PATIENTS ===== \
+'''
+      patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
+719        3467             21.93             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
+440         636             26.36      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
+953        4732             26.72      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
+'''
+===== OLDEST PATIENTS ===== \
+'''
+      patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
+208         339             90.43             MASTECTOMY  Breast Cancer   Breast Invasive Mixed Mucinous Carcinoma 
+200         319             92.14             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
+395         581             96.29             MASTECTOMY  Breast Cancer           Breast Invasive Ductal Carcinoma 
+'''
 
+The three youngest patients were diagnosed between 21.93 and 26.72 years of age, while the three oldest were diagnosed between 90.43 and 96.29 years. \
+This demonstrates the wide age range represented in the dataset.\
+
+---
 ### Q3 · How many rows per category, and the mean of a numeric column per category? → groupby()
-Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (col "patient_id") \
+Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id") \
 ===== CANCER SUBTYPE ===== \
- integrative_cluster \
-1       132 \
-10      219 \
-2        72 \
-3       282 \
-4ER+    244 \
-4ER-     74 \
-5       184 \
-6        84 \
-7       182 \
-8       289 \
-9       142 \
-Name: patient_id, dtype: int64 \
+'''
+                      patient_count   mean_age
+integrative_cluster                          
+1                              132  59.532045
+10                             219  53.503562
+2                               72  65.055139
+3                              282  62.220709
+4ER+                           244  61.930656
+4ER-                            74  56.717027
+5                              184  56.758478
+6                               84  63.663452
+7                              182  65.380714
+8                              289  63.981315
+9                              142  63.483873
+'''
+The number of patients varied considerably between molecular subtypes, from 72 patients in cluster 2 to 289 in cluster 8. \
+Mean age at diagnosis also differed, with cluster 10 having the youngest mean age (53.50 years) and cluster 7 the oldest (65.38 years). \
 
+---
 ### Q4 · How many rows meet a condition you choose? What % of all rows? → df[...]
-396 patients had chemo, 20.8% from total
-
+396 patients in dataset had chemotherapy, 20.8% from total number of patients (so approximately 1 in 5 patients).
+---
 ### Q5 · Are two numeric columns related? → corr() + scatter plot
-Explored  correlation between cancer cell agresiveness and Nottingham prognostic index, Pearson correlation coefficient = 0.7205310224015096
+Explored correlation between tumor size and number of positive lymph nodes. \
+Pearson correlation coefficient was 0.26466450167679695, indicating a weak positive linear correlation, suggesting that patients with larger tumors tend to have slightly more positive lymph nodes. \
+However, the scatter plot shows considerable variability, indicating that tumor size alone is not a strong predictor of lymph node involvement.

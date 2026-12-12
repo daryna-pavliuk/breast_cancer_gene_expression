@@ -14,30 +14,36 @@ print("\n===== DESCRIPTION =====\n", df.describe())
 print("\n===== AGE =====\n", df["age_at_diagnosis"].describe())
 
 # three oldest and youngest patients (Q2)
-print("\n===== YOUNGEST PATIENTS =====\n", df["age_at_diagnosis"].sort_values(ignore_index=True).head(3))
-print("\n===== OLDEST PATIENTS =====\n", df["age_at_diagnosis"].sort_values(ascending=False, ignore_index=True).head(3))
+print("\n===== YOUNGEST PATIENTS =====\n",
+    df.sort_values("age_at_diagnosis").iloc[:, 0:5].head(3))
 
-# how many patients had each cancer subtype based on gene expression (Q3)
-print("\n===== CANCER SUBTYPE =====\n", df.groupby("integrative_cluster")["patient_id"].count())
+print("\n===== OLDEST PATIENTS =====\n",
+    df.sort_values("age_at_diagnosis").iloc[:, 0:5].tail(3))
+
+# how many patients had each cancer subtype based on gene expression, 
+# mean age for getting a diagnosis for each subtype(Q3)
+print("\n===== CANCER SUBTYPE =====\n", 
+    df.groupby("integrative_cluster").agg(
+    patient_count=("patient_id", "size"),
+    mean_age=("age_at_diagnosis", "mean")
+))
+
 
 # how many patients had chemotherapy (Q4)
-chemo_number = df[df["chemotherapy"] == 1].shape[0]
-total_number = df.shape[0]
+chemo_number = df[df["chemotherapy"] == 1].shape[0]        #rows with chemo = 1
+total_number = df.shape[0]                                 # rows total
 chemo_percent = round(chemo_number/total_number*100, 2)
 print(f"\n===== CHEMOTHERAPY =====")
-print(f"{chemo_number} patients had chemo, {chemo_percent}% from total")
+print(f"{chemo_number} patients in dataset had chemo, {chemo_percent}% from total number of patients.\n")
 
 # is there correlation between cancer cell agresiveness and nottingham_prognostic_index (Q5)
-print(df["nottingham_prognostic_index"].corr(df["neoplasm_histologic_grade"]))
+print("\n===== Pearson correlation between Tumor size vs. Positive lymph nodes?: =====\n", 
+    df["tumor_size"].corr(df["lymph_nodes_examined_positive"]))
 
 fig, ax = plt.subplots()
-ax.scatter(df["nottingham_prognostic_index"], df["neoplasm_histologic_grade"])
-ax.set_xlabel("Nottingham prognostic index")
-ax.set_ylabel("neoplasm histologic grade")
-ax.set_title("Correlation between cancer agressiveness and prognosis")
-fig.savefig("output/correlation_prognosis_vs_cancer_agressivness.png", dpi=150, bbox_inches="tight")
+ax.scatter(df["tumor_size"], df["lymph_nodes_examined_positive"])
+ax.set_xlabel("Tumor size")
+ax.set_ylabel("Positive lymph nodes")
+ax.set_title("Correlation between Tumor size vs. Positive lymph nodes")
+fig.savefig("output/correlation_tumor_size_vs_positive_lymph_nodes.png", dpi=150, bbox_inches="tight")
 plt.show()
-#genes_start_from = df.columns.get_loc("brca1")
-#genes_end_at = df.columns.get_loc("siah1_mut")
-#df_genes = df.iloc[:, genes_start_from:genes_end_at]
-#print(df_genes.describe())
