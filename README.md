@@ -11,7 +11,7 @@ https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-prof
 
 ## Questions about the dataset:
 There are 1904 rows and 693 columns. \
-### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
+### Q1 · What are the min, max, mean and median of your numeric columns? → describe() ###
 
 I was exploring the age when patients got their breast cancer diagnosis. \
 ===== AGE ===== \
@@ -28,29 +28,29 @@ The youngest patient was 21.93 years old and the oldest was 96.29 years old. \
 The mean and median are quite close, suggesting that the age distribution is not strongly skewed.
 ---
 ### Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
-===== YOUNGEST PATIENTS ===== \
+===== YOUNGEST PATIENTS ===== 
 ```
       patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
 719        3467             21.93             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
 440         636             26.36      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
 953        4732             26.72      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
 ```
-===== OLDEST PATIENTS ===== \
-'''
+===== OLDEST PATIENTS =====
+```
       patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
 208         339             90.43             MASTECTOMY  Breast Cancer   Breast Invasive Mixed Mucinous Carcinoma 
 200         319             92.14             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
 395         581             96.29             MASTECTOMY  Breast Cancer           Breast Invasive Ductal Carcinoma 
-'''
+```
 
 The three youngest patients were diagnosed between 21.93 and 26.72 years of age, while the three oldest were diagnosed between 90.43 and 96.29 years. \
-This demonstrates the wide age range represented in the dataset.\
+This demonstrates the wide age range represented in the dataset.
 
 ---
 ### Q3 · How many rows per category, and the mean of a numeric column per category? → groupby()
-Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id") \
-===== CANCER SUBTYPE ===== \
-'''
+Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id")
+===== CANCER SUBTYPE ===== 
+```
                       patient_count   mean_age
 integrative_cluster                          
 1                              132  59.532045
@@ -64,9 +64,9 @@ integrative_cluster
 7                              182  65.380714
 8                              289  63.981315
 9                              142  63.483873
-'''
+```
 The number of patients varied considerably between molecular subtypes, from 72 patients in cluster 2 to 289 in cluster 8. \
-Mean age at diagnosis also differed, with cluster 10 having the youngest mean age (53.50 years) and cluster 7 the oldest (65.38 years). \
+Mean age at diagnosis also differed, with cluster 10 having the youngest mean age (53.50 years) and cluster 7 the oldest (65.38 years).
 
 ---
 ### Q4 · How many rows meet a condition you choose? What % of all rows? → df[...]
