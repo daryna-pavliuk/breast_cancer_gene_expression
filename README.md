@@ -1,7 +1,7 @@
 # breast_cancer_gene_expression
 **Exam date 18.12.2026**
 
-This is the final project for the cs501 course. \
+This is the final project for the cs501 course, made by Daryna Pavliuk. \
 The goal of the project to explore gene expression in different patients diagnosed with breast cancer. \
 
 The dataset is freely availible on Kaggle: \
@@ -10,19 +10,19 @@ https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-prof
 ---
 
 ## Questions about the dataset:
-There are 1904 rows and 693 columns. \
-### Q1 · What are the min, max, mean and median of your numeric columns? → describe() ###
-
-I was exploring the age when patients got their breast cancer diagnosis. \
-===== AGE ===== \
-count    1904.000000  \
-mean       61.087054 -> average age of getting the diagnosis \
-std        12.978711 \
-min        21.930000 -> age of the youngest patient \
-25%        51.375000 \
-50%        61.770000 -> median age \
-75%        70.592500 \
-max        96.290000 -> age of the oldest patient \ 
+### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
+I was exploring the age when patients got their breast cancer diagnosis. 
+===== AGE =====
+```
+count    1904.000000  
+mean       61.087054 -> average age of getting the diagnosis
+std        12.978711 
+min        21.930000 -> age of the youngest patient
+25%        51.375000 
+50%        61.770000 -> median age
+75%        70.592500 
+max        96.290000 -> age of the oldest patient
+```
 The average age at breast cancer diagnosis was 61.09 years, while the median was 61.77 years. \
 The youngest patient was 21.93 years old and the oldest was 96.29 years old. \
 The mean and median are quite close, suggesting that the age distribution is not strongly skewed.
