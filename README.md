@@ -26,6 +26,7 @@ max        96.290000 -> age of the oldest patient
 The average age at breast cancer diagnosis was 61.09 years, while the median was 61.77 years. \
 The youngest patient was 21.93 years old and the oldest was 96.29 years old. \
 The mean and median are quite close, suggesting that the age distribution is not strongly skewed.
+
 ---
 ### Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
 ===== YOUNGEST PATIENTS ===== 
@@ -48,7 +49,7 @@ This demonstrates the wide age range represented in the dataset.
 
 ---
 ### Q3 · How many rows per category, and the mean of a numeric column per category? → groupby()
-Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id")
+Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id") \
 ===== CANCER SUBTYPE ===== 
 ```
                       patient_count   mean_age
@@ -71,6 +72,7 @@ Mean age at diagnosis also differed, with cluster 10 having the youngest mean ag
 ---
 ### Q4 · How many rows meet a condition you choose? What % of all rows? → df[...]
 396 patients in dataset had chemotherapy, 20.8% from total number of patients (so approximately 1 in 5 patients).
+
 ---
 ### Q5 · Are two numeric columns related? → corr() + scatter plot
 Explored correlation between tumor size and number of positive lymph nodes. \
