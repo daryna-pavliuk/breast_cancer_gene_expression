@@ -42,8 +42,8 @@ print("\n===== Pearson correlation between Tumor size vs. Positive lymph nodes?:
 
 fig, ax = plt.subplots()
 ax.scatter(df["tumor_size"], df["lymph_nodes_examined_positive"])
-ax.set_xlabel("Tumor size")
-ax.set_ylabel("Positive lymph nodes")
+ax.set_xlabel("Tumor size, mm")
+ax.set_ylabel("Number of positive lymph nodes")
 ax.set_title("Correlation between Tumor size vs. Positive lymph nodes")
 fig.savefig("output/correlation_tumor_size_vs_positive_lymph_nodes.png", dpi=150, bbox_inches="tight")
 plt.show()
