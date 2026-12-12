@@ -1,5 +1,6 @@
 # breast_cancer_gene_expression
 **Exam date 18.12.2026**
+
 This is the final project for the cs501 course. 
 The goal of the project to explore gene expression in different patients diagnosed with breast cancer. 
 
@@ -12,8 +13,8 @@ https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-prof
 
 ### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
 I was exploring the age when patients got their breast cancer diagnosis. 
-===== AGE =====
- count    1904.000000
+===== AGE ===== \
+ count    1904.000000 \
 mean       61.087054 -> average age of getting the diagnosis
 std        12.978711
 min        21.930000 -> age of the youngest patient
