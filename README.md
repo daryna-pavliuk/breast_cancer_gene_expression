@@ -2,12 +2,12 @@
 **Exam date 18.12.2026**
 
 This is the final project for the cs501 course, made by Daryna Pavliuk. \
-The goal of the project to explore gene expression in different patients diagnosed with breast cancer. \
+The goal of the project to explore gene expression in different patients diagnosed with breast cancer.
 
 The dataset is freely availible on Kaggle: \
 https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-profiles-metabric
 
-To run project:
+To run the project:
 ```
 git clone https://github.com/daryna-pavliuk/breast_cancer_gene_expression.git
 cd breast_cancer_gene_expression
