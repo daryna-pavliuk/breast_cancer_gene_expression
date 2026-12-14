@@ -37,7 +37,7 @@ def explore_dataset(df):
     print(f"{chemo_number} patients in dataset had chemo, {chemo_percent}% from total number of patients.\n")
     
     # is there correlation between cancer cell agresiveness and nottingham_prognostic_index (Q5)
-    print("\n===== Pearson correlation between Tumor size vs. Positive lymph nodes?: =====\n", 
+    print("\n===== Pearson correlation between Tumor size vs. Positive lymph nodes =====\n", 
         df["tumor_size"].corr(df["lymph_nodes_examined_positive"]))
     
     fig, ax = plt.subplots()
