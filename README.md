@@ -7,6 +7,12 @@ The goal of the project to explore gene expression in different patients diagnos
 The dataset is freely availible on Kaggle: \
 https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-profiles-metabric
 
+To run project:
+```
+git clone https://github.com/daryna-pavliuk/breast_cancer_gene_expression.git
+cd breast_cancer_gene_expression
+python3 main.py
+```
 ---
 
 ## Questions about the dataset:
@@ -78,3 +84,13 @@ Mean age at diagnosis also differed, with cluster 10 having the youngest mean ag
 Explored correlation between tumor size and number of positive lymph nodes. \
 Pearson correlation coefficient was 0.26466450167679695, indicating a weak positive linear correlation, suggesting that patients with larger tumors tend to have slightly more positive lymph nodes. \
 However, the scatter plot shows considerable variability, indicating that tumor size alone is not a strong predictor of lymph node involvement.
+
+---
+## Own research
+---
+### 1. Which genes show the strongest positive or negative correlations between their expression levels and tumor size in breast cancer patients?
+
+I examined correlations between gene expression and histological grade using Spearman method, because histological grade takes ordinal values from 1 to 3. AURKA showed the strongest positive association (Spearman ρ = 0.524), while APH1B showed the strongest negative association among the top-ranked genes (ρ = −0.464). AURKA is related to cell-cycle regulation and mitosis, which is biologically consistent with its association with higher-grade tumors.
+
+### 2. Does BRCA1 gene expression differ between ER-positive and ER-negative breast tumors?
+I compared BRCA1 gene expression between ER-positive and ER-negative breast tumors in the METABRIC dataset. Both groups showed similar median expression levels and substantial overlap in their distributions. These results suggest no major difference in BRCA1 expression between the two groups from the dataset, although statistical significance was not assessed.
