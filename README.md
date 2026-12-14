@@ -21,8 +21,8 @@ python3 main.py
 ## Questions about the dataset:
 ### Q1 · What are the min, max, mean and median of your numeric columns? → describe()
 I was exploring the age when patients got their breast cancer diagnosis. 
-===== AGE =====
 ```
+===== AGE =====
 count    1904.000000  
 mean       61.087054 -> average age of getting the diagnosis
 std        12.978711 
@@ -38,15 +38,15 @@ The mean and median are quite close, suggesting that the age distribution is not
 
 ---
 ### Q2 · Which are the top 3 and bottom 3 rows by a numeric column? → sort_values()
-===== YOUNGEST PATIENTS ===== 
 ```
+===== YOUNGEST PATIENTS ===== 
       patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
 719        3467             21.93             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
 440         636             26.36      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
 953        4732             26.72      BREAST CONSERVING  Breast Cancer           Breast Invasive Ductal Carcinoma 
 ```
-===== OLDEST PATIENTS =====
 ```
+===== OLDEST PATIENTS =====
       patient_id  age_at_diagnosis type_of_breast_surgery    cancer_type                       cancer_type_detailed
 208         339             90.43             MASTECTOMY  Breast Cancer   Breast Invasive Mixed Mucinous Carcinoma 
 200         319             92.14             MASTECTOMY  Breast Cancer  Breast Mixed Ductal and Lobular Carcinoma 
@@ -58,9 +58,9 @@ This demonstrates the wide age range represented in the dataset.
 
 ---
 ### Q3 · How many rows per category, and the mean of a numeric column per category? → groupby()
-Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id") \
-===== CANCER SUBTYPE ===== 
+Grouped data by cancer sybtypes (column "integrative_cluster"), and counted number of patients (column "patient_id")
 ```
+===== CANCER SUBTYPE ===== 
                       patient_count   mean_age
 integrative_cluster                          
 1                              132  59.532045
@@ -93,7 +93,9 @@ However, the scatter plot shows considerable variability, indicating that tumor 
 ---
 ### 1. Which genes show the strongest positive or negative correlations between their expression levels and tumor size in breast cancer patients?
 
-I examined correlations between gene expression and histological grade using Spearman method, because histological grade takes ordinal values from 1 to 3. AURKA showed the strongest positive association (Spearman ρ = 0.524), while APH1B showed the strongest negative association among the top-ranked genes (ρ = −0.464). AURKA is related to cell-cycle regulation and mitosis, which is biologically consistent with its association with higher-grade tumors.
+I examined correlations between gene expression and histological grade using Spearman method, because histological grade takes ordinal values from 1 to 3. AURKA showed the strongest positive association (Spearman ρ = 0.524), while APH1B showed the strongest negative association among the top-ranked genes (ρ = −0.464). \
+AURKA is related to cell-cycle regulation and mitosis, which is biologically consistent with its association with higher-grade tumors.
 
 ### 2. Does BRCA1 gene expression differ between ER-positive and ER-negative breast tumors?
-I compared BRCA1 gene expression between ER-positive and ER-negative breast tumors in the METABRIC dataset. Both groups showed similar median expression levels and substantial overlap in their distributions. These results suggest no major difference in BRCA1 expression between the two groups from the dataset, although statistical significance was not assessed.
+I compared BRCA1 gene expression between ER-positive and ER-negative breast tumors in the METABRIC dataset. Both groups showed similar median expression levels and substantial overlap in their distributions. \
+These results suggest no major difference in BRCA1 expression between the two groups from the dataset, although statistical significance was not assessed.
