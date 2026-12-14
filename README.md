@@ -90,7 +90,6 @@ However, the scatter plot shows considerable variability, indicating that tumor 
 
 ---
 ## Own research
----
 ### 1. Which genes show the strongest positive or negative correlations between their expression levels and tumor size in breast cancer patients?
 
 I examined correlations between gene expression and histological grade using Spearman method, because histological grade takes ordinal values from 1 to 3. AURKA showed the strongest positive association (Spearman ρ = 0.524), while APH1B showed the strongest negative association among the top-ranked genes (ρ = −0.464). \
