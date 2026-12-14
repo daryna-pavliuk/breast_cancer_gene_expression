@@ -29,14 +29,14 @@ def plot_correlations_histogram(df, target):
 
 def plot_brca1_by_er_status(df):
     # select the relevant columns and remove missing values
-    data = df[["er_status", "pik3ca_mut"]].dropna()
+    data = df[["er_status", "brca1"]].dropna()
 
     # separate patients by ER status
-    positive = data[data["er_status"] == "Positive"]["pik3ca_mut"]
-    negative = data[data["er_status"] == "Negative"]["pik3ca_mut"]
+    positive = data[data["er_status"] == "Positive"]["brca1"]
+    negative = data[data["er_status"] == "Negative"]["brca1"]
 
     # calculate summary statistics
-    summary = data.groupby("er_status")["pik3ca_mut"].agg(
+    summary = data.groupby("er_status")["brca1"].agg(
         ["count", "mean", "median"])
 
     # create box plot
