@@ -7,14 +7,23 @@ The goal of the project to explore gene expression in different patients diagnos
 The dataset is freely availible on Kaggle: \
 https://www.kaggle.com/datasets/raghadalharbi/breast-cancer-gene-expression-profiles-metabric
 
-To run the project:
+To run the project on MacOS:
 ```
 git clone https://github.com/daryna-pavliuk/breast_cancer_gene_expression.git
 cd breast_cancer_gene_expression
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python3 main.py
+python3 code/main.py
+```
+On Windows:
+```
+git clone https://github.com/daryna-pavliuk/breast_cancer_gene_expression.git
+cd breast_cancer_gene_expression
+python -m venv .venv
+source .venv/Scripts/activate
+python -m pip install -r requirements.txt
+python code/main.py
 ```
 ---
 
