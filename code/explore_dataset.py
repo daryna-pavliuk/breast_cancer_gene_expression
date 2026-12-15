@@ -3,7 +3,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # exploring the data before the main analysis
-df = pd.read_csv("data/METABRIC_RNA_Mutation.csv")
 def explore_dataset(df):
     print("\n===== HEAD =====\n", df.head())
     print("\n===== SHAPE =====\n", df.shape)
