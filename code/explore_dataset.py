@@ -35,7 +35,7 @@ def explore_dataset(df):
     print(f"\n===== CHEMOTHERAPY =====")
     print(f"{chemo_number} patients in dataset had chemo, {chemo_percent}% from total number of patients.\n")
     
-    # is there correlation between cancer cell agresiveness and nottingham_prognostic_index (Q5)
+    # is there correlation between tumor size and number of positive lymph nodes (Q5)
     print("\n===== Pearson correlation between Tumor size vs. Positive lymph nodes =====\n", 
         df["tumor_size"].corr(df["lymph_nodes_examined_positive"]))
     
